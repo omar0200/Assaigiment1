@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.about-section {
+  background-color: #1abc9c;
+
+  color: white;
+  text-align: center;
+  padding: 7rem 20px;
+}
+
+.about-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.divider .line {
+  width: 50px;
+  height: 3px;
+  background-color: white;
+  display: inline-block;
+}
+
+.divider .star i {
+  font-size: 18px;
+}
+.about-content {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.about-content p {
+  flex: 1;
+  min-width: 250px;
+  line-height: 1.6;
+}
